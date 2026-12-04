@@ -68,7 +68,7 @@ with st.sidebar:
         if st.button(f"📄 {item['nome']} · {item['data']}", key=f"h{item['id']}"):
             st.session_state["aberto"] = item["id"]
 
-st.title("📄 Resumidor de Textos com IA")
+st.title("Texto Resumido com IA")
 st.caption("Envie um PDF ou texto e receba um resumo em segundos")
 
 aberto = st.session_state.get("aberto")
@@ -109,7 +109,7 @@ else:
                     except Exception:
                         st.error("O Gemini está ocupado agora 😅 Espere um pouquinho e tente de novo.")
                 if resumo:
-                                        agora = datetime.now()
+                    agora = datetime.now()
                     novo = {
                         "id": agora.strftime("%Y%m%d%H%M%S%f"),
                         "nome": arquivo.name,
