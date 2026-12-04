@@ -22,4 +22,3 @@ Aplicação em Python que usa a API do Gemini (LLM) para gerar resumos automáti
 ## Sobre o projeto
 Projeto pessoal criado para praticar integração de APIs de LLMs e desenvolvimento de interfaces em Python.
 
-Feito por Nathalia Silva, estudante de Engenharia de Software.
